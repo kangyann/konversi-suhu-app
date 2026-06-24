@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Konversi Suhu</string>
+    <string name="home_title">Konversi Suhu</string>
+    <string name="home_subtitle">Konversi satuan suhu dengan mudah dan cepat</string>
+    <string name="home_description">Aplikasi ini membantu Anda mengkonversi suhu dari Celcius ke berbagai satuan lainnya</string>
+    <string name="btn_mulai_konversi">Mulai Konversi</string>
+    <string name="hint_celcius">Masukkan Nilai Celcius</string>
+    <string name="btn_konversi">KONVERSI</string>
+    <string name="label_celcius">CELCIUS</string>
+    <string name="label_kelvin">KELVIN</string>
+    <string name="label_fahrenheit">FAHRENHEIT</string>
+    <string name="label_reamur">RÉAMUR</string>
+    <string name="result_kelvin">Hasil Kelvin</string>
+    <string name="result_fahrenheit">Hasil Fahrenheit</string>
+    <string name="result_reamur">Hasil Réamur</string>
+    <string name="formula_title">Rumus Konversi</string>
+    <string name="formula_kelvin">K = °C + 273.15</string>
+    <string name="formula_fahrenheit">°F = (°C × 9/5) + 32</string>
+    <string name="formula_reamur">°R = °C × 4/5</string>
+    <string name="error_empty">Masukkan nilai suhu terlebih dahulu</string>
+    <string name="error_invalid">Nilai suhu tidak valid</string>
+    <string name="back">Kembali</string>
+    <string name="celsius_symbol">°C</string>
+    <string name="kelvin_symbol">K</string>
+    <string name="fahrenheit_symbol">°F</string>
+    <string name="reamur_symbol">°R</string>
+</resources>

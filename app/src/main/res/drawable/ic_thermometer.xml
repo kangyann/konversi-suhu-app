@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M60,60 m-58,0 a58,58 0 1,0 116,0 a58,58 0 1,0 -116,0" />
+
+    <!-- Inner circle highlight -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M60,60 m-45,0 a45,45 0 1,0 90,0 a45,45 0 1,0 -90,0" />
+
+    <!-- Thermometer body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,30 L60,30 C56.5,30 54,32.5 54,36 L54,72 C51,74.5 49,78 49,82 C49,89.7 54.3,95 62,95 C69.7,95 75,89.7 75,82 C75,78 73,74.5 70,72 L70,36 C70,32.5 67.5,30 64,30 Z" />
+
+    <!-- Thermometer bulb fill -->
+    <path
+        android:fillColor="#F06292"
+        android:pathData="M62,88 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+
+    <!-- Mercury -->
+    <path
+        android:fillColor="#F06292"
+        android:pathData="M58,72 L58,50 L66,50 L66,72 Z" />
+
+    <!-- Tick marks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,45 L75,45 M70,52 L75,52 M70,59 L75,59 M70,66 L75,66"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+
+    <!-- Degree symbols around -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M30,30 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#E91E8C"
+        android:pathData="M85,25 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M90,60 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+</vector>

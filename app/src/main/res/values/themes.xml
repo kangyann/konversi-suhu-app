@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Base.Theme.KonversiSuhu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryDark">@color/primary_blue_dark</item>
+        <item name="colorAccent">@color/accent_pink</item>
+        <item name="android:windowBackground">@color/bg_cream</item>
+    </style>
+
+    <style name="Theme.KonversiSuhu" parent="Base.Theme.KonversiSuhu" />
+
+    <!-- Custom AppBar style -->
+    <style name="AppBarStyle" parent="Widget.AppCompat.ActionBar">
+        <item name="background">@color/primary_blue</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+    <!-- Konversi Button Style -->
+    <style name="ButtonKonversi">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+</resources>
